@@ -1,1 +1,3 @@
 date_utc,snapshot_sha256,ledger_head,tsa_time,tsr
+Dec 19 15:33:56 2026 GMT,0f464fa90ecd32496ef780ff17be78a1a87d6e8f5efba8516c11d3475ea7880c,93e579bbd8e5344267ffc7347cacc1cad3269f844383bde597bfa5aea8e457eb,Dec 19 15:33:56 2026 GMT,tsr/0f464fa90ecd3249.tsr
+Dec 19 15:35:53 2026 GMT,af2dd98ba7bf4cb2dc849e8e5232e713d1af33ace8eaa9d6c37c12dc0567af74,6296791e18d10fd4d4bdbb054d3df1625b1c706d21c2b72dd2ab7104c2e4da8e,Dec 19 15:35:53 2026 GMT,tsr/af2dd98ba7bf4cb2.tsr
